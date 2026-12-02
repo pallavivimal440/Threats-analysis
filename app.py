@@ -406,9 +406,9 @@ display live defense news and provide AI-powered strategic recommendations.
 
     st.subheader("👨‍💻 Developer")
 
-    st.success("Manish Gautam")
+    st.success("PALLAVI VIMAL")
 
-    st.write("BSERC AI Internship Project")
+    st.write("Project")
 
 # ==================================================
 # FOOTER
@@ -417,9 +417,9 @@ display live defense news and provide AI-powered strategic recommendations.
 st.markdown("---")
 
 st.caption(
-    "🛡️ AI Strategic Decision Support System | BSERC Internship Project"
+    "🛡️ AI Strategic Decision Support System |  Project"
 )
 
 st.caption(
-    "Developed by MANISH GAUTAM"
+    "Developed by PALLVI VIMAL"
 )
